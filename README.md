@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="ScholarRaah project cover" width="100%">
+</div>
+
 # ScholarRaah
 
 **A source-linked scholarship application readiness workspace**  
