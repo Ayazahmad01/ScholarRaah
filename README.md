@@ -2,6 +2,8 @@
   <img src="docs/project-cover.svg" alt="ScholarRaah project cover" width="100%">
 </div>
 
+[![Build and tests](https://github.com/Ayazahmad01/ScholarRaah/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ayazahmad01/ScholarRaah/actions/workflows/ci.yml)
+
 # ScholarRaah
 
 **A source-linked scholarship application readiness workspace**  
